@@ -1,5 +1,7 @@
 This is the html only code to use plotly with papaparse.js to exemplify plotting actions on a timeline given the initial csv file example. In time the CSV file will change as parsing logic and how we use the plotly. However, this is handy to illustrate the basic usage of plotly without the bloat of using other UI frameworks using just vanilla js.
 
+This was created in June 27 the details changed since than but the basics of utilizing plotyly and papaparse will stay the same.
+
 ```html
 <!DOCTYPE html>
 <html lang="en">

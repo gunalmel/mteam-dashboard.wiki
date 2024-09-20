@@ -24,8 +24,10 @@ The data in the actions CSV file has changed to simplify the identification of
     2. Column B is the identifier/name of the stage. e.g.: `(1)V-Tach 2D(action)` (1) designates the first stage
     3. In column B the first time an entry like `(1)....(action)` designates where the first stage/phase starts
     4. In column B, after a phase has started, if the same identifier/name shows up again with columns C, D, E, F being blank that's the end of the stage/phase transition and it's also the start of the new stage/phase transition. <mark>_There should not be gap between stages/phases_</mark>  
-2. _Before_ or _after_ an action row, there may be another row explaining if the action in the previous or following row is an error and the last column will display why it's an error which should be displayed on the scatter plot once hovered over that erroneous action that will show up with a color-coded visual cue (to be decided how that visual cue should be, separate image depending on what kind of action, a colored circle/square around it etc.) **Challenge:** There was an example during the meeting where the row indicating the action was an error appeared before or after and also with a timestamp not matching the action it identified. Also, there were 3 erroneous actions for which there was only one row identifying all of them as errors.
-3. In the CSV, there were many warning and error action rows. Those are going to be used to find the missing actions.
+2. `Erroneous Actions`: Accompanying and action row, there may be another row explaining if the action in the previous or following row is an error. The last column in that row will display why it's an error. That reason should be displayed on the scatter plot once hovered over that erroneous action. **Challenges:**   
+    1. The row indicating the action was an error appeared _before_ or _after_ and, also with a timestamp not matching the action it identified.  
+    2. There were 3 erroneous actions for which there was only one row identifying all of them as errors.
+3. `Missing Actions`: In the CSV, there were many warning and error action rows. Those are going to be used to find the missing actions.
 
 Kerim mentioned during the meeting that we are going to discuss and decide how to visually highlight actions depending on they are correct, or erroneous and also how to display missing actions.
 Kerim mentioned in his email on 09/04 to Viyaliy that he was considering using a popup to display warnings (missing actions) to which Vitaliy replied positive on 09/04

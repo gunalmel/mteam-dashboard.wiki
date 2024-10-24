@@ -23,7 +23,7 @@ Stage lines on the Actions Scatter Plot should match the corresponding stage lin
 #### 3. Plot and Video Synchronization
 
 The Actions Scatter Plot and the video timeline must be synchronized.
-The cognitive load plot will include a selector (such as tabs, buttons, or a dropdown) to choose the performer of the simulation, allowing the plot to display cognitive load changes over time for the selected individual. However, the video and Actions Scatter Plot will remain unchanged regardless of the selected performer..
+The cognitive load plot will include a selector (such as tabs, buttons, or a dropdown) to choose the performer of the simulation, allowing the plot to display cognitive load changes over time for the selected individual. However, the video and Actions Scatter Plot will remain unchanged regardless of the selected performer.
 
 #### 4. Pre-Processed Cognitive Load Data
 

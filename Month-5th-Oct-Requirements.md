@@ -35,9 +35,14 @@ The frontend will not perform any calculations for cognitive load averages.
 The video data should be trimmed to align with the start of the simulation.
 The team is exploring automated methods to detect the appropriate start and end timestamps for the video.
 
-#### Data sent by Min Park on 10/22/2024
+#### Data sent by [Min Park](mailto:phyunmin@umich.edu) on 10/22/2024
 
 [cognitive-load-data-102224.zip](https://github.com/user-attachments/files/17499365/cognitive-load-data-102224.zip)
+
+> I am sending you five JSON files that contain cognitive load data for the airway, compressor, defib, and team lead, along with the smoothed average data.
+>The data is in a two-dimensional format with the structure (time, cognitive load). The time values are in integer format as Unix timestamps, so feel free to convert them as needed. All the timestamps are aligned across the data sets, and NaN values are present in cases where data was unavailable.
+
+>If you have any questions, please feel free to contact me.
 
 ## [AI Agent Summary for Action Items](https://tldv.io/app/meetings/67094ef73af10f0013d715f0)
 

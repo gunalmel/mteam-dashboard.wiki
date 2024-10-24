@@ -35,9 +35,7 @@ The frontend will not perform any calculations for cognitive load averages.
 The video data should be trimmed to align with the start of the simulation.
 The team is exploring automated methods to detect the appropriate start and end timestamps for the video.
 
-## Action Items
-
-[AI Agent Summary for Action Items](https://tldv.io/app/meetings/67094ef73af10f0013d715f0)
+## [AI Agent Summary for Action Items](https://tldv.io/app/meetings/67094ef73af10f0013d715f0)
 
 1. Start with the cognitive load visualization, using the data files that will be provided. [33:25](https://tldv.io/app/meetings/67094ef73af10f0013d715f0?t=2005) 
 2. JSON file(s) containing the cognitive load data will be sent, as well as any pre-processed data like averages, by the end of the day. [42:22](https://tldv.io/app/meetings/67094ef73af10f0013d715f0?t=2542) 

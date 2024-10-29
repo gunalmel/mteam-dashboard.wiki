@@ -33,7 +33,10 @@ The frontend will not perform any calculations for cognitive load averages.
 #### 5. Video Alignment
 
 The video data should be trimmed to align with the start of the simulation.
-The team is exploring automated methods to detect the appropriate start and end timestamps for the video.
+The team is exploring automated methods to detect the video's appropriate start and end timestamps.
+
+<img width="748" alt="image" src="https://github.com/user-attachments/assets/52bdc255-3a25-41f5-ac95-59f4762ddb7c">
+
 
 #### Data sent by [Min Park](mailto:phyunmin@umich.edu) on 10/22/2024
 

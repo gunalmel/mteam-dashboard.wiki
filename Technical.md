@@ -9,7 +9,7 @@ becomes
 
 `https://dl.dropboxusercontent.com/scl/fi/1ls2txjhf6y1yqeab37i9/timeline-multiplayer-09302024.csv?rlkey=3opuazpyvp606md15pnjaxm3q&st=dvi2kwwd&dl=0`
 
-then CORS error goes away. Reference: https://www.dropboxforum.com/t5/Dropbox-API-Support-Feedback/CORS-request/td-p/190563
+then CORS error goes away. References: [Direct Download on "/scl" Links is Solved](https://www.dropboxforum.com/t5/View-download-and-export/Shared-Link-quot-scl-quot-to-quot-s-quot/m-p/695266/highlight/true#M49151), [CORS request](https://www.dropboxforum.com/t5/Dropbox-API-Support-Feedback/CORS-request/m-p/190724/highlight/true#M8232)
 
 2. Another solution to the problem is to use DropBox API using a bearer token. However, sharing a personal token is an issue, especially within the source code even for testing purposes. Create an app first at https://www.dropbox.com/developers/apps then use Generate token.
 ```js

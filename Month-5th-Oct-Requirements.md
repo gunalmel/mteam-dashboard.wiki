@@ -37,8 +37,9 @@ The team is exploring automated methods to detect the video's appropriate start 
 
 <img width="748" alt="image" src="https://github.com/user-attachments/assets/52bdc255-3a25-41f5-ac95-59f4762ddb7c">
 
+### Data
 
-#### Data sent by [Min Park](mailto:phyunmin@umich.edu) on 10/22/2024
+#### [Min Park](mailto:phyunmin@umich.edu) on 10/22/2024
 
 [cognitive-load-data-102224.zip](https://github.com/user-attachments/files/17499365/cognitive-load-data-102224.zip)
 
@@ -46,6 +47,28 @@ The team is exploring automated methods to detect the video's appropriate start 
 >The data is in a two-dimensional format with the structure (time, cognitive load). The time values are in integer format as Unix timestamps, so feel free to convert them as needed. All the timestamps are aligned across the data sets, and NaN values are present in cases where data was unavailable.
 
 >If you have any questions, please feel free to contact me.
+
+#### [Min Park](mailto:phyunmin@umich.edu) on 10/30/2024
+
+[visual-attention-data.zip](https://github.com/user-attachments/files/17623607/visual-attention-data.zip)
+
+> I am attaching gaze data for 09/30/2024 session
+the format would be time(unix time), object, category order
+for example, 
+```json 
+{"time":1727713666.5999999046,"object":"Middle Part Vital Cognitive","category":"Monitors"}
+{"time":1727713666.7999999523,"object":"Middle Part Vital Cognitive","category":"Monitors"}
+{"time":1727713666.9000000954,"object":null,"category":null}
+{"time":1727713667.4000000954,"object":"NetworkUser2","category":"Team"}
+{"time":1727713667.7000000477,"object":null,"category":null}
+{"time":1727713667.9000000954,"object":null,"category":null}
+{"time":1727713668.2000000477,"object":"NetworkUser1","category":"Team"}
+{"time":1727713668.5999999046,"object":null,"category":null}
+{"time":1727713669.0,"object":"Pump_Mask_Interactable_R(Clone)","category":"Equipment"}
+```  
+> note that the time is rounded by the first decimal unlike the cognitive load as the gazed is tracked in milliseconds
+the plot we are expecting would be a stacked barchart that shows the proportion of the gaze in regards of category with the sliding time window
+let me know if you have any questions!
 
 ## [AI Agent Summary for Action Items](https://tldv.io/app/meetings/67094ef73af10f0013d715f0)
 

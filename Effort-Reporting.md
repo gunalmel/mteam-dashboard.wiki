@@ -9,7 +9,7 @@ Kerim sent to Vitaliy in email on Oct 13, 2024 at 2:04
 | CRT Enhancements | August 16 | October 11 | 5.5 | 8 | 13.5 |
 | Total | June 5 | October 30 | 40.5 | 17.5 | 58 |
 
-### Nov 11 Gaze Plot - Unreported
+### Nov 11 Gaze Plot - Reported to Vitaliy on 11/11/2024
 
 | Iteration | From | Through | Kali | Mel | Total |
 | --- | --- | --- | --- | --- | --- | 

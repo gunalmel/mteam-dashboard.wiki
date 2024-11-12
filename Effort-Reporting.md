@@ -1,8 +1,16 @@
-## Oct 30 Cognitive Load Start - Unreported
+## Oct 13 Clinical Review Timeline - Reported 
+
+Kerim sent to Vitaliy in email on Oct 13, 2024 at 2:04
+
+| Iteration | From | Through | Kali | Mel | Total |
+| --- | --- | --- | --- | --- | --- | 
+| CRT Initial Prototype | June 20 | July 5 | 10 | 6 | 16|
+| CRT Enhancements | July 18 | July 29 | 25 | 3.5 | 28.5 |
+| CRT Enhancements | August 16 | October 11 | 5.5 | 8 | 13.5 |
+| Total | June 5 | October 30 | 40.5 | 17.5 | 58 |
 
 
-
-## Oct 30 Cognitive Load Start - Unreported
+## Oct 30 Cognitive Load - Unreported
 
 | Iteration | From | Through | Kali | Mel | Total |
 | --- | --- | --- | --- | --- | --- | 

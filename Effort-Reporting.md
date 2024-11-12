@@ -29,4 +29,4 @@ Kerim sent to Vitaliy in email on Oct 13, 2024 at 2:04
 | CRT Enhancements | August 16 | October 11 | 5.5 | 8 | 13.5 |
 | Cognitive Load Prototype | October 22 | October 30 | 0.5 | 8.5 | 8.5 |
 | Gaze (Visual Attention) Prototype | October 30 | November 11 | | 11.5 |  |
-| Total | June 5 | October 30 |  | 37.5 |  |
+| Total | June 5 | November 11 |  | 37.5 |  |

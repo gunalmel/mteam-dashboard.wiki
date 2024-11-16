@@ -1,5 +1,6 @@
-### Min Park <phyunmin@umich.edu> comments on delivery for the Month 5th October requirements
+### Update to Month 5th October requirements
 
+From: Min Park <[phyunmin@umich.edu](mailto:phyunmin@umich.edu)>
 Date: Thu, Nov 14, 2024 at 5:28 PM  
 Subject: Re: [MTEAM-VR] Cognitive load json data for the front-end  
 To: Kali YILMAZ <[kyilmaz@umich.edu](mailto:kyilmaz@umich.edu)>  

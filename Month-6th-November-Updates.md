@@ -19,7 +19,7 @@ Cc: Vitaliy Popov <[vipopov@umich.edu](mailto:vipopov@umich.edu)>, Alanson Sampl
 > * Equipment: Yellow
 > * Monitor: GreenOther: Purple
 > * Other: Purple
-> 4. Graph Title: Update the graph title to “Visual Attention.”  
+> 4. Graph Title: Update the graph title to “Visual Attention.”  [#39](../../issues/39)
 > 5. Y-Axis Title: Change the Y-axis title on the Visual Attention graph to “Proportion of time spent looking at each object/area of interest.”  [#41](../../issues/41)
 > 6. Tooltip Object ID Display: When hovering over the bar chart, display the specific object IDs instead of the categories. For example, in cases like:  
 > * {"time": 1727713674.8, "object": "Pump_Mask_Interactable_R(Clone)", "category": "Equipment"}

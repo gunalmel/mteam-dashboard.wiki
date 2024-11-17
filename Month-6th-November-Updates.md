@@ -10,9 +10,9 @@ Cc: Vitaliy Popov <[vipopov@umich.edu](mailto:vipopov@umich.edu)>, Alanson Sampl
 > Good morning, Kali and the Front-End Team,
 >
 > We reviewed the updated dashboard during Wednesday’s meeting, and it looks fantastic! We have a few suggestions to make it even better:  
-> 1. Unify User Selection: Unify the four user buttons for two graphs. When a user is selected, both graphs should update automatically to reflect that user’s role. Please place this selection control above the cognitive load graph.  
-> 2. Fix User Buttons Position: Position all four user buttons at the top of the graph so they are always visible, rather than appearing only when the rollover button is clicked (see attached image for reference).  
-> 3. Consistent Legend Colors and Order: Ensure consistent colors and object order in the fixation graph legend across all user roles:
+> 1. Unify User Selection: Unify the four user buttons for two graphs. When a user is selected, both graphs should update automatically to reflect that user’s role. Please place this selection control above the cognitive load graph.  [#38](../../issues/38)
+> 2. Fix User Buttons Position: Position all four user buttons at the top of the graph so they are always visible, rather than appearing only when the rollover button is clicked (see attached image for reference). [#38](../../issues/38) 
+> 3. Consistent Legend Colors and Order: Ensure consistent colors and object order in the fixation graph legend across all user roles: [#40](../../issues/40)
 > * Tablet: Grey
 > * Patient: Red
 > * Team: Blue

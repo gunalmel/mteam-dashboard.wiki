@@ -29,9 +29,9 @@ Kerim sent to Vitaliy in email on Oct 13, 2024 at 2:04
 | CRT Initial Prototype | June 20 | July 5 | 10 | 6 | 16|
 | CRT Enhancements | July 18 | July 29 | 25 | 3.5 | 28.5 |
 | CRT Enhancements | August 16 | October 11 | 5.5 | 8 | 13.5 |
-| Cognitive Load Prototype | October 22 | October 30 | 0.5 | 8.5 | 9 | --made a mistake here reported as 8.5
+| Cognitive Load Prototype | October 22 | October 30 | 0.5 | 8.5 | 9 --made a mistake here reported as 8.5| 
 | Gaze (Visual Attention) Prototype | October 30 | November 11 | 4.5 | 11.5 | 16 |
-| Total | June 5 | November 11 | 45.5 | 37.5 | 83 | -- mistake above made an erroneous report 82.5 instead of 83
+| Total | June 5 | November 11 | 45.5 | 37.5 | 83 -- mistake above made an erroneous report 82.5 instead of 83| 
 
 ### Nov 17 Gaze Plot Enhancements - Not Reported to Vitaliy 
 

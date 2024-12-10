@@ -2,10 +2,10 @@
 
 On Tuesday, December 10, 2024 at 04:28:22 AM EST, Vitaliy Popov <vipopov@umich.edu> wrote:
 
-> From: Vitaliy Popov <[vipopov@umich.edu](mailto:vipopov@umich.edu)>
-> Subject: Re: [MTEAM-VR] Cognitive load json data for the front-end
-> To: Kali YILMAZ <[kyilmaz@umich.edu](mailto:kyilmaz@umich.edu)>
-> Cc: Min Park <[phyunmin@umich.edu](mailto:phyunmin@umich.edu)>, Alanson Sample <[apsample@umich.edu](mailto:apsample@umich.edu)>, Melih Gunal <[gunalmel@yahoo.com](mailto:gunalmel@yahoo.com)>
+From: Vitaliy Popov <[vipopov@umich.edu](mailto:vipopov@umich.edu)>
+Subject: Re: [MTEAM-VR] Cognitive load json data for the front-end
+To: Kali YILMAZ <[kyilmaz@umich.edu](mailto:kyilmaz@umich.edu)>
+Cc: Min Park <[phyunmin@umich.edu](mailto:phyunmin@umich.edu)>, Alanson Sample <[apsample@umich.edu](mailto:apsample@umich.edu)>, Melih Gunal <[gunalmel@yahoo.com](mailto:gunalmel@yahoo.com)>
 >
 > Hi Kali,
 >

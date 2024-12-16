@@ -57,5 +57,5 @@ We will need to explain the 0.5 hr error in previously reported effort table to 
 | Cognitive Load Prototype | October 22 | October 30 | 0.5 | 8.5 | 9 | 
 | Gaze (Visual Attention) Prototype | October 30 | November 11 | 4.5 | 11.5 | 16 |
 | Gaze (Visual Attention) Enhancements | November 14 | November 17 | 3 | 1.75 | 4.75 |
-| Overall Enhancements | December 10 |  |  | 1.15 (up to Dec 10) |  |
+| Overall Enhancements | December 10 |  |  | 1.15 (up to Dec 10) + 30 min (up to Dec 15) |  |
 | Total | June 5 |  |  |  |  |

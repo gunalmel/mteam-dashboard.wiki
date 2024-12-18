@@ -47,7 +47,7 @@ We will need to explain the 0.5 hr error in previously reported effort table to 
 | Gaze (Visual Attention) Enhancements | November 14 | November 17 | 3 | 1.75 | 4.75 |
 | Total | June 5 | November 17 | 48.5 | 39.25 | 87.75 |
 
-### Dec .... Overall Enhancements - Not Reported to Vitaliy 
+### Dec 17 Overall Enhancements - Not Reported to Vitaliy 
 
 | Iteration | From | Through | Kali | Mel | Total |
 | --- | --- | --- | --- | --- | --- | 
@@ -57,5 +57,5 @@ We will need to explain the 0.5 hr error in previously reported effort table to 
 | Cognitive Load Prototype | October 22 | October 30 | 0.5 | 8.5 | 9 | 
 | Gaze (Visual Attention) Prototype | October 30 | November 11 | 4.5 | 11.5 | 16 |
 | Gaze (Visual Attention) Enhancements | November 14 | November 17 | 3 | 1.75 | 4.75 |
-| Overall Enhancements | December 10 | December 17 | 0 | 1.45 | 1.45 |
-| Total | June 5 | December 17 |  |  |  |
+| Overall Enhancements | December 10 | December 17 | 0 | 1.75 | 1.75 |
+| Total | June 5 | December 17 | 48.5 | 41 | 89.5 |

@@ -22,3 +22,18 @@ Cc: Min Park <[phyunmin@umich.edu](mailto:phyunmin@umich.edu)>, Alanson Sample <
 > Please let me know if something is unclear and/or if you need further information.
 >Many thanks,
 >-Vitaliy
+
+On Mon, Dec 30, 2024 at 11:44 AM, Vitaliy Popov <vipopov@umich.edu> wrote:
+
+> Hi Mel and Kali,
+
+> First of all, I apologize for my super delayed response. A bunch of deadlines were waiting for me when I returned to Ann Arbor from my EU research visit. I am finally catching my breath. 
+
+> The dashboard looks comprehensive and reflects exactly the features we discussed. The time report is fine too. I only have minor comments: 1. the video player is a bit jumpy when scrolling down from "Clinical review timeline" (CRT) to "Cognitive load" and "Gaze." Once you get past the CRT, the video player behaves much smoother. 2. We will need a drop-down menu to select different simulation sessions (probably based on date) to display.
+
+> I do not envision any major technical development at this point. On our end, we plan to do small trials with the cardiac arrest instructions where they practice using this dashboard. On the technical side, we will test how quickly we can get the data through the end-to-end pipeline, i.e., new data collected -> visualized on the dashboard. 
+
+> What are your suggestions for handing over the front-end code? I will also talk to my budget admin. person after the holiday break to initiate the payment to both of you.
+
+> Thank you so much for your outstanding work and Happy 2025!
+> -Vitaliy

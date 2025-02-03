@@ -72,5 +72,5 @@ We will need to explain the 0.5 hr error in previously reported effort table to 
 | Gaze (Visual Attention) Enhancements | November 14 | November 17 | 3 | 1.75 | 4.75 |
 | Overall Enhancements | December 10 | December 17 | 0 | 1.75 | 1.75 |
 | Data Source Selection to Integrate Backend | December 18 | January 13 | 3.5 | 2 | 5.5 |
-| Interface Updates for Actions Plot | January 31 | February 3 | 0 | 1.5 | 1.5 |
+| Interface Updates for CRT | January 31 | February 3 | 0 | 1.5 | 1.5 |
 | Total | June 5 | January 13 | 52 | 44.5 | 96.5 |

@@ -60,7 +60,7 @@ We will need to explain the 0.5 hr error in previously reported effort table to 
 | Overall Enhancements | December 10 | December 17 | 0 | 1.75 | 1.75 |
 | Total | June 5 | December 17 | 48.5 | 41 | 89.5 |
 
-### Jan 13 Overall Enhancements - Not Reported to Vitaliy
+### Feb 3 Action Plot and Data Selection Enhancements - Reported to Vitaliy on 02/03/2025
 
 | Iteration | From | Through | Kali | Mel | Total |
 | --- | --- | --- | --- | --- | --- | 
@@ -71,5 +71,6 @@ We will need to explain the 0.5 hr error in previously reported effort table to 
 | Gaze (Visual Attention) Prototype | October 30 | November 11 | 4.5 | 11.5 | 16 |
 | Gaze (Visual Attention) Enhancements | November 14 | November 17 | 3 | 1.75 | 4.75 |
 | Overall Enhancements | December 10 | December 17 | 0 | 1.75 | 1.75 |
-| Visual Enhancements | December 18 | January 13 | 3.5 | 0 | 3.5 |
-| Total | June 5 | January 13 | 52.0 | 41 | 93 |
+| Data Source Selection to Integrate Backend | December 18 | January 13 | 3.5 | 2 | 5.5 |
+| Interface Updates for Actions Plot | January 31 | February 3 | 0 | 1.5 | 1.5 |
+| Total | June 5 | January 13 | 52 | 44.5 | 96.5 |

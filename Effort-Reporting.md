@@ -74,3 +74,5 @@ We will need to explain the 0.5 hr error in previously reported effort table to 
 | Data Source Selection to Integrate Backend | December 18 | January 13 | 3.5 | 2 | 5.5 |
 | Interface Updates for CRT | January 31 | February 3 | 0 | 1.5 | 1.5 |
 | Total | June 5 | January 13 | 52 | 44.5 | 96.5 |
+
+Mel is paid on April 18 for 44.5 hrs.
